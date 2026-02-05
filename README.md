@@ -79,10 +79,4 @@ npm run lint
 
 - MIT-style (add LICENSE file if you want an explicit license)
 
----
 
-If you want, I can also:
-
-- Add a short `LICENSE` file
-- Add a `CONTRIBUTING.md` or issue/PR templates
-- Update `package.json` `repository` field and add a recommended repo name
