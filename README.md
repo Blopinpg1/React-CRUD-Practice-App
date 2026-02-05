@@ -71,12 +71,7 @@ npm run lint
 - Replace the API base URL in [src/utils/axios.jsx](src/utils/axios.jsx) with your backend endpoint.
 - The app is intended as a learning project; error handling is minimal but easy to extend.
 
-**Contributing**
 
-- Feel free to open issues or PRs. Keep changes focused and add short descriptions to PRs.
 
-**License**
-
-- MIT-style (add LICENSE file if you want an explicit license)
 
 
